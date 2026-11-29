@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T18:15:09.970Z",
+  "generatedAt": "2026-11-29T18:41:58.579Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5637,
+  "count": 5638,
   "comics": [
     {
       "id": 5,
@@ -67621,7 +67621,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "...happy thanksgiving...?",
-      "comments": 96
+      "comments": 97
     },
     {
       "id": 27877,
@@ -67645,7 +67645,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "'the various greek words in the bible for the different kinds of love are actually quite useful!'",
-      "comments": 53
+      "comments": 62
+    },
+    {
+      "id": 27894,
+      "title": "Bronto",
+      "slug": "bronto",
+      "link": "https://www.dumbingofage.com/comic/bronto/",
+      "publishedAt": "2026-11-29T05:01:40.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/11/2026-11-29-brontosaurus.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "other levels don't have dinosaur counters, dina'll be safe",
+      "comments": 45
     }
   ]
 }
