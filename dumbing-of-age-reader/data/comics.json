@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T18:41:58.579Z",
+  "generatedAt": "2026-11-30T23:24:19.189Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5638,
+  "count": 5639,
   "comics": [
     {
       "id": 5,
@@ -67633,7 +67633,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "ha HA! cookies on dowels",
-      "comments": 68
+      "comments": 69
     },
     {
       "id": 27880,
@@ -67645,7 +67645,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "'the various greek words in the bible for the different kinds of love are actually quite useful!'",
-      "comments": 62
+      "comments": 64
     },
     {
       "id": 27894,
@@ -67657,7 +67657,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "other levels don't have dinosaur counters, dina'll be safe",
-      "comments": 45
+      "comments": 60
+    },
+    {
+      "id": 28092,
+      "title": "Comfier",
+      "slug": "comfier",
+      "link": "https://www.dumbingofage.com/comic/comfier/",
+      "publishedAt": "2026-11-30T05:01:27.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-11-30-comfierr.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "oh i've wasted my life",
+      "comments": 61
     }
   ]
 }
