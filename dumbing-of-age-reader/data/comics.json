@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T23:24:19.189Z",
+  "generatedAt": "2026-12-02T07:58:59.725Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5639,
+  "count": 5641,
   "comics": [
     {
       "id": 5,
@@ -67033,7 +67033,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "yes the ids print edition disappeared and returned irl before i even got to writing this part of the story but i'm going ahead with it anyway",
-      "comments": 58
+      "comments": 56
     },
     {
       "id": 20896,
@@ -67597,7 +67597,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "charlie pays attention SOMETIMES",
-      "comments": 69
+      "comments": 70
     },
     {
       "id": 27870,
@@ -67657,7 +67657,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "other levels don't have dinosaur counters, dina'll be safe",
-      "comments": 60
+      "comments": 61
     },
     {
       "id": 28092,
@@ -67669,7 +67669,31 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "oh i've wasted my life",
-      "comments": 61
+      "comments": 74
+    },
+    {
+      "id": 28074,
+      "title": "Caught up",
+      "slug": "caught-up-2",
+      "link": "https://www.dumbingofage.com/comic/caught-up-2/",
+      "publishedAt": "2026-12-01T05:01:38.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-01-caughtupsdsd.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "further up and further in",
+      "comments": 67
+    },
+    {
+      "id": 28096,
+      "title": "Smack!",
+      "slug": "smack",
+      "link": "https://www.dumbingofage.com/comic/smack/",
+      "publishedAt": "2026-12-02T05:01:12.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-02-smack.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "END OF STORYLINE",
+      "comments": 15
     }
   ]
 }
