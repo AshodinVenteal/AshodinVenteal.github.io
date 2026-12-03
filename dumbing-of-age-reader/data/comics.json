@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T07:58:59.725Z",
+  "generatedAt": "2026-12-03T12:36:56.399Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5641,
+  "count": 5642,
   "comics": [
     {
       "id": 5,
@@ -67621,7 +67621,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "...happy thanksgiving...?",
-      "comments": 97
+      "comments": 98
     },
     {
       "id": 27877,
@@ -67681,7 +67681,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "further up and further in",
-      "comments": 67
+      "comments": 68
     },
     {
       "id": 28096,
@@ -67693,7 +67693,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "END OF STORYLINE",
-      "comments": 15
+      "comments": 48
+    },
+    {
+      "id": 28157,
+      "title": "A-woke-i-Girl",
+      "slug": "a-woke-i-girl",
+      "link": "https://www.dumbingofage.com/comic/a-woke-i-girl/",
+      "publishedAt": "2026-12-03T05:01:03.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-03-awokeigirl.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "finally when somebody asks if bj cat shows up in the next storyline i can say YEAH",
+      "comments": 35
     }
   ]
 }
