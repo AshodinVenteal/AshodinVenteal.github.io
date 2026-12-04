@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T12:36:56.399Z",
+  "generatedAt": "2026-12-04T19:03:38.239Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5642,
+  "count": 5643,
   "comics": [
     {
       "id": 5,
@@ -67693,7 +67693,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "END OF STORYLINE",
-      "comments": 48
+      "comments": 50
     },
     {
       "id": 28157,
@@ -67705,7 +67705,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "finally when somebody asks if bj cat shows up in the next storyline i can say YEAH",
-      "comments": 35
+      "comments": 63
+    },
+    {
+      "id": 28160,
+      "title": "Catch up",
+      "slug": "catch-up",
+      "link": "https://www.dumbingofage.com/comic/catch-up/",
+      "publishedAt": "2026-12-04T05:01:13.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-04-catchup.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "how'd she get in front of me",
+      "comments": 64
     }
   ]
 }
