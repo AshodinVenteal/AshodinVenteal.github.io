@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T19:03:38.239Z",
+  "generatedAt": "2026-12-05T18:46:54.171Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5643,
+  "count": 5644,
   "comics": [
     {
       "id": 5,
@@ -67585,7 +67585,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "yes these two are still together, sorry",
-      "comments": 113
+      "comments": 114
     },
     {
       "id": 27866,
@@ -67717,7 +67717,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "how'd she get in front of me",
-      "comments": 64
+      "comments": 74
+    },
+    {
+      "id": 28162,
+      "title": "Foolesse",
+      "slug": "foolesse",
+      "link": "https://www.dumbingofage.com/comic/foolesse/",
+      "publishedAt": "2026-12-05T05:01:07.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-05-foolesse.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "all my supervillain interactions are now anticlimactically deescalated, for medical reasons",
+      "comments": 36
     }
   ]
 }
