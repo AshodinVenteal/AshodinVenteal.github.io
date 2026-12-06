@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T18:46:54.171Z",
+  "generatedAt": "2026-12-06T18:43:52.523Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5644,
+  "count": 5645,
   "comics": [
     {
       "id": 5,
@@ -67729,7 +67729,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "all my supervillain interactions are now anticlimactically deescalated, for medical reasons",
-      "comments": 36
+      "comments": 44
+    },
+    {
+      "id": 28166,
+      "title": "Gash",
+      "slug": "gash",
+      "link": "https://www.dumbingofage.com/comic/gash/",
+      "publishedAt": "2026-12-06T05:01:50.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-06-gash.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "also her notary might get suspicious re: the apology note for being amazi-girl, might also have to also sign an NDA",
+      "comments": 44
     }
   ]
 }
