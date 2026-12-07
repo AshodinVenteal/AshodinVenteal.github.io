@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T18:43:52.523Z",
+  "generatedAt": "2026-12-07T23:49:24.225Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5645,
+  "count": 5646,
   "comics": [
     {
       "id": 5,
@@ -67729,7 +67729,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "all my supervillain interactions are now anticlimactically deescalated, for medical reasons",
-      "comments": 44
+      "comments": 45
     },
     {
       "id": 28166,
@@ -67741,7 +67741,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "also her notary might get suspicious re: the apology note for being amazi-girl, might also have to also sign an NDA",
-      "comments": 44
+      "comments": 54
+    },
+    {
+      "id": 28169,
+      "title": "Spec",
+      "slug": "spec",
+      "link": "https://www.dumbingofage.com/comic/spec/",
+      "publishedAt": "2026-12-07T05:01:07.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-07-spec.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "that kohl's should open in a few hours",
+      "comments": 52
     }
   ]
 }
