@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T23:49:24.225Z",
+  "generatedAt": "2026-12-08T21:56:38.943Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5646,
+  "count": 5647,
   "comics": [
     {
       "id": 5,
@@ -67681,7 +67681,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "further up and further in",
-      "comments": 68
+      "comments": 69
     },
     {
       "id": 28096,
@@ -67753,7 +67753,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "that kohl's should open in a few hours",
-      "comments": 52
+      "comments": 60
+    },
+    {
+      "id": 28172,
+      "title": "Throat",
+      "slug": "throat",
+      "link": "https://www.dumbingofage.com/comic/throat/",
+      "publishedAt": "2026-12-08T05:01:16.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-08-throat.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "the legal age for smoking has changed since the strip began",
+      "comments": 69
     }
   ]
 }
