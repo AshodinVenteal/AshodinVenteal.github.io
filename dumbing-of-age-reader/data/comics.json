@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T21:56:38.943Z",
+  "generatedAt": "2026-12-10T00:53:55.012Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5647,
+  "count": 5648,
   "comics": [
     {
       "id": 5,
@@ -67753,7 +67753,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "that kohl's should open in a few hours",
-      "comments": 60
+      "comments": 61
     },
     {
       "id": 28172,
@@ -67765,7 +67765,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "the legal age for smoking has changed since the strip began",
-      "comments": 69
+      "comments": 81
+    },
+    {
+      "id": 28174,
+      "title": "Facilitatin'",
+      "slug": "facilitatin",
+      "link": "https://www.dumbingofage.com/comic/facilitatin/",
+      "publishedAt": "2026-12-09T05:01:31.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-09-facilitatin.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "ominous whupwhup",
+      "comments": 55
     }
   ]
 }
