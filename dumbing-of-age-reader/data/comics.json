@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T00:53:55.012Z",
+  "generatedAt": "2026-12-11T03:26:43.668Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5648,
+  "count": 5649,
   "comics": [
     {
       "id": 5,
@@ -67777,7 +67777,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "ominous whupwhup",
-      "comments": 55
+      "comments": 64
+    },
+    {
+      "id": 28177,
+      "title": "It's been-",
+      "slug": "its-been",
+      "link": "https://www.dumbingofage.com/comic/its-been/",
+      "publishedAt": "2026-12-10T05:01:10.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-10-itsbeen.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "that's bce, joyce",
+      "comments": 53
     }
   ]
 }
