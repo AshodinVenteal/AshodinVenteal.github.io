@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T03:26:43.668Z",
+  "generatedAt": "2026-12-12T03:22:14.170Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5649,
+  "count": 5650,
   "comics": [
     {
       "id": 5,
@@ -67693,7 +67693,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "END OF STORYLINE",
-      "comments": 50
+      "comments": 51
     },
     {
       "id": 28157,
@@ -67725,7 +67725,7 @@
       "slug": "foolesse",
       "link": "https://www.dumbingofage.com/comic/foolesse/",
       "publishedAt": "2026-12-05T05:01:07.000Z",
-      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-05-foolesse.png",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-05-foolesse.png",
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "all my supervillain interactions are now anticlimactically deescalated, for medical reasons",
@@ -67789,7 +67789,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "that's bce, joyce",
-      "comments": 53
+      "comments": 54
+    },
+    {
+      "id": 28181,
+      "title": "Whupwhupwhupwhupwhupwhupwhup",
+      "slug": "whupwhupwhupwhupwhupwhupwhup",
+      "link": "https://www.dumbingofage.com/comic/whupwhupwhupwhupwhupwhupwhup/",
+      "publishedAt": "2026-12-11T05:01:53.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-11-whupwhupwhupwhup.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "ominous whupping will continue until morale improves",
+      "comments": 45
     }
   ]
 }
