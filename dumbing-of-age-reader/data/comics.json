@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T03:22:14.170Z",
+  "generatedAt": "2026-12-13T02:00:11.442Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5650,
+  "count": 5651,
   "comics": [
     {
       "id": 5,
@@ -67802,6 +67802,18 @@
       "imageHeight": 333,
       "hoverText": "ominous whupping will continue until morale improves",
       "comments": 45
+    },
+    {
+      "id": 28183,
+      "title": "Helichopter",
+      "slug": "helichopter",
+      "link": "https://www.dumbingofage.com/comic/helichopter/",
+      "publishedAt": "2026-12-12T05:01:13.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-12-helichopter.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "i know him / check that schnoz / that was that little guy who spoke to roz / all those years ago",
+      "comments": 60
     }
   ]
 }
