@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T02:00:11.442Z",
+  "generatedAt": "2026-12-14T01:54:23.947Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5651,
+  "count": 5652,
   "comics": [
     {
       "id": 5,
@@ -67813,7 +67813,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "i know him / check that schnoz / that was that little guy who spoke to roz / all those years ago",
-      "comments": 60
+      "comments": 68
+    },
+    {
+      "id": 28187,
+      "title": "Deany",
+      "slug": "deany",
+      "link": "https://www.dumbingofage.com/comic/deany/",
+      "publishedAt": "2026-12-13T05:01:59.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/03/2026-12-13-deany.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "they have bodies!!!!!!!!",
+      "comments": 57
     }
   ]
 }
