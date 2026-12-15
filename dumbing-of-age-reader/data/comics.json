@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T01:54:23.947Z",
+  "generatedAt": "2026-12-15T07:39:45.456Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5652,
+  "count": 5654,
   "comics": [
     {
       "id": 5,
@@ -67813,7 +67813,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "i know him / check that schnoz / that was that little guy who spoke to roz / all those years ago",
-      "comments": 68
+      "comments": 70
     },
     {
       "id": 28187,
@@ -67825,7 +67825,31 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "they have bodies!!!!!!!!",
-      "comments": 57
+      "comments": 63
+    },
+    {
+      "id": 28189,
+      "title": "Congesting",
+      "slug": "congesting",
+      "link": "https://www.dumbingofage.com/comic/congesting/",
+      "publishedAt": "2026-12-14T05:01:40.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-14-congesting.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "what jackets DON'T you have, sal",
+      "comments": 80
+    },
+    {
+      "id": 28192,
+      "title": "Our parents",
+      "slug": "our-parents",
+      "link": "https://www.dumbingofage.com/comic/our-parents/",
+      "publishedAt": "2026-12-15T05:01:54.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-15-ourparents.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "we're just normal men, we're just innoce-- well hold on",
+      "comments": 13
     }
   ]
 }
