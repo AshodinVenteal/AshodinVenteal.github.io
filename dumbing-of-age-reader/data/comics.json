@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T04:45:03.898Z",
+  "generatedAt": "2026-12-16T19:55:25.944Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5654,
+  "count": 5655,
   "comics": [
     {
       "id": 5,
@@ -67849,7 +67849,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "we're just normal men, we're just innoce-- well hold on",
-      "comments": 39
+      "comments": 42
+    },
+    {
+      "id": 28195,
+      "title": "Doctors",
+      "slug": "doctors",
+      "link": "https://www.dumbingofage.com/comic/doctors/",
+      "publishedAt": "2026-12-16T05:01:14.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-16-doctors.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "hello anthony plus some others, i'm dad",
+      "comments": 69
     }
   ]
 }
