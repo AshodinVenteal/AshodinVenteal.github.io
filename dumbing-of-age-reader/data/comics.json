@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T19:55:25.944Z",
+  "generatedAt": "2026-12-17T16:34:16.685Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5655,
+  "count": 5656,
   "comics": [
     {
       "id": 5,
@@ -67849,7 +67849,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "we're just normal men, we're just innoce-- well hold on",
-      "comments": 42
+      "comments": 43
     },
     {
       "id": 28195,
@@ -67861,7 +67861,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "hello anthony plus some others, i'm dad",
-      "comments": 69
+      "comments": 89
+    },
+    {
+      "id": 28271,
+      "title": "Mellow",
+      "slug": "mellow",
+      "link": "https://www.dumbingofage.com/comic/mellow/",
+      "publishedAt": "2026-12-17T05:01:00.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-17-mellow.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "something superheroey, like monologue at length",
+      "comments": 47
     }
   ]
 }
