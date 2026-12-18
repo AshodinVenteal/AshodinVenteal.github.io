@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T16:34:16.685Z",
+  "generatedAt": "2026-12-18T16:14:19.435Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5656,
+  "count": 5657,
   "comics": [
     {
       "id": 5,
@@ -67369,7 +67369,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "if i play this right, the entire audience will be Ruthing along with Ruth at the end there",
-      "comments": 58
+      "comments": 59
     },
     {
       "id": 27741,
@@ -67753,7 +67753,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "that kohl's should open in a few hours",
-      "comments": 61
+      "comments": 62
     },
     {
       "id": 28172,
@@ -67837,7 +67837,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "what jackets DON'T you have, sal",
-      "comments": 84
+      "comments": 85
     },
     {
       "id": 28192,
@@ -67873,7 +67873,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "something superheroey, like monologue at length",
-      "comments": 47
+      "comments": 64
+    },
+    {
+      "id": 28268,
+      "title": "Unconditional",
+      "slug": "unconditional",
+      "link": "https://www.dumbingofage.com/comic/unconditional/",
+      "publishedAt": "2026-12-18T05:01:10.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-18-unconditional.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "joyce has been practicing with her dorothy paper dolls",
+      "comments": 19
     }
   ]
 }
