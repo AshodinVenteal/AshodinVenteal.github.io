@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T16:14:19.435Z",
+  "generatedAt": "2026-12-19T15:28:26.461Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5657,
+  "count": 5658,
   "comics": [
     {
       "id": 5,
@@ -67885,7 +67885,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "joyce has been practicing with her dorothy paper dolls",
-      "comments": 19
+      "comments": 29
+    },
+    {
+      "id": 28280,
+      "title": "Tone",
+      "slug": "tone",
+      "link": "https://www.dumbingofage.com/comic/tone/",
+      "publishedAt": "2026-12-19T05:01:17.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/04/2026-12-19-tone.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "come on i'm dean / and my hands aren't so clean / at this moment / i am arguing",
+      "comments": 53
     }
   ]
 }
