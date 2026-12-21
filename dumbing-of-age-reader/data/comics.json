@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T15:41:35.762Z",
+  "generatedAt": "2026-12-21T19:49:26.045Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5659,
+  "count": 5660,
   "comics": [
     {
       "id": 5,
@@ -67897,7 +67897,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "come on i'm dean / and my hands aren't so clean / at this moment / i am arguing",
-      "comments": 76
+      "comments": 81
     },
     {
       "id": 28327,
@@ -67909,7 +67909,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "asma are you upstairs, asma are you upstairs, are you upstairs asma",
-      "comments": 41
+      "comments": 51
+    },
+    {
+      "id": 28332,
+      "title": "Pointed",
+      "slug": "pointed",
+      "link": "https://www.dumbingofage.com/comic/pointed/",
+      "publishedAt": "2026-12-21T05:01:18.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/04/2026-12-21-pointed.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "Joyce figured it out?! JOYCE? this is a real low point, yeah, this one hurts",
+      "comments": 67
     }
   ]
 }
