@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T19:49:26.045Z",
+  "generatedAt": "2026-12-22T17:33:15.248Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5660,
+  "count": 5661,
   "comics": [
     {
       "id": 5,
@@ -67909,7 +67909,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "asma are you upstairs, asma are you upstairs, are you upstairs asma",
-      "comments": 51
+      "comments": 54
     },
     {
       "id": 28332,
@@ -67921,7 +67921,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "Joyce figured it out?! JOYCE? this is a real low point, yeah, this one hurts",
-      "comments": 67
+      "comments": 78
+    },
+    {
+      "id": 28354,
+      "title": "Quorum",
+      "slug": "quorum",
+      "link": "https://www.dumbingofage.com/comic/quorum/",
+      "publishedAt": "2026-12-22T05:01:14.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/04/2026-12-22-quorum.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "and you know how my family feels about buffoonery",
+      "comments": 104
     }
   ]
 }
