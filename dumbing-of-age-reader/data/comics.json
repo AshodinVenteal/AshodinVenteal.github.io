@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T17:33:15.248Z",
+  "generatedAt": "2026-12-23T17:16:46.561Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5661,
+  "count": 5662,
   "comics": [
     {
       "id": 5,
@@ -67249,7 +67249,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "shadow infrastructure is a great band name",
-      "comments": 168
+      "comments": 167
     },
     {
       "id": 27593,
@@ -67405,7 +67405,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "desperately seeking a jackhammer",
-      "comments": 113
+      "comments": 112
     },
     {
       "id": 27751,
@@ -67501,7 +67501,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "on the to-do list",
-      "comments": 68
+      "comments": 67
     },
     {
       "id": 27818,
@@ -67513,7 +67513,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "dumbing of age book 17: SOUNDS LIKE THAT SUCKS!",
-      "comments": 67
+      "comments": 66
     },
     {
       "id": 27821,
@@ -67621,7 +67621,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "...happy thanksgiving...?",
-      "comments": 98
+      "comments": 94
     },
     {
       "id": 27877,
@@ -67645,7 +67645,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "'the various greek words in the bible for the different kinds of love are actually quite useful!'",
-      "comments": 64
+      "comments": 63
     },
     {
       "id": 27894,
@@ -67705,7 +67705,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "finally when somebody asks if bj cat shows up in the next storyline i can say YEAH",
-      "comments": 63
+      "comments": 62
     },
     {
       "id": 28160,
@@ -67753,7 +67753,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "that kohl's should open in a few hours",
-      "comments": 62
+      "comments": 58
     },
     {
       "id": 28172,
@@ -67777,7 +67777,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "ominous whupwhup",
-      "comments": 64
+      "comments": 63
     },
     {
       "id": 28177,
@@ -67849,7 +67849,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "we're just normal men, we're just innoce-- well hold on",
-      "comments": 43
+      "comments": 42
     },
     {
       "id": 28195,
@@ -67873,7 +67873,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "something superheroey, like monologue at length",
-      "comments": 64
+      "comments": 63
     },
     {
       "id": 28268,
@@ -67933,7 +67933,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "and you know how my family feels about buffoonery",
-      "comments": 104
+      "comments": 131
+    },
+    {
+      "id": 28357,
+      "title": "Profiled",
+      "slug": "profiled",
+      "link": "https://www.dumbingofage.com/comic/profiled/",
+      "publishedAt": "2026-12-23T05:01:04.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-23-profiled.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "yes that's the top of other rachel's head between rachel and ruth",
+      "comments": 83
     }
   ]
 }
