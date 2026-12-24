@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T17:16:46.561Z",
+  "generatedAt": "2026-12-24T17:15:51.632Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5662,
+  "count": 5663,
   "comics": [
     {
       "id": 5,
@@ -67249,7 +67249,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "shadow infrastructure is a great band name",
-      "comments": 167
+      "comments": 166
     },
     {
       "id": 27593,
@@ -67273,7 +67273,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "he means his penis",
-      "comments": 132
+      "comments": 130
     },
     {
       "id": 27639,
@@ -67285,7 +67285,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "narrator: and it was",
-      "comments": 137
+      "comments": 132
     },
     {
       "id": 27710,
@@ -67297,7 +67297,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "the worst defcon is the one in dark of the moon",
-      "comments": 148
+      "comments": 147
     },
     {
       "id": 27714,
@@ -67345,7 +67345,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "wrote this comic in the morning and then that afternoon as i was inking it congress passed more money for ICE 'training'",
-      "comments": 65
+      "comments": 64
     },
     {
       "id": 27725,
@@ -67585,7 +67585,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "yes these two are still together, sorry",
-      "comments": 114
+      "comments": 113
     },
     {
       "id": 27866,
@@ -67669,7 +67669,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "oh i've wasted my life",
-      "comments": 74
+      "comments": 73
     },
     {
       "id": 28074,
@@ -67921,7 +67921,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "Joyce figured it out?! JOYCE? this is a real low point, yeah, this one hurts",
-      "comments": 78
+      "comments": 77
     },
     {
       "id": 28354,
@@ -67933,7 +67933,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "and you know how my family feels about buffoonery",
-      "comments": 131
+      "comments": 124
     },
     {
       "id": 28357,
@@ -67945,7 +67945,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "yes that's the top of other rachel's head between rachel and ruth",
-      "comments": 83
+      "comments": 99
+    },
+    {
+      "id": 28360,
+      "title": "Deanaling",
+      "slug": "deanaling",
+      "link": "https://www.dumbingofage.com/comic/deanaling/",
+      "publishedAt": "2026-12-24T05:01:10.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/04/2026-12-24-deanaling.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "realizing too late that it can read as 'de-anal-ing'",
+      "comments": 69
     }
   ]
 }
