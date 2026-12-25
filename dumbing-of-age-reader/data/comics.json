@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T17:15:51.632Z",
+  "generatedAt": "2026-12-25T17:14:38.110Z",
   "source": "https://www.dumbingofage.com/comic/feed/",
-  "count": 5663,
+  "count": 5664,
   "comics": [
     {
       "id": 5,
@@ -67945,7 +67945,7 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "yes that's the top of other rachel's head between rachel and ruth",
-      "comments": 99
+      "comments": 100
     },
     {
       "id": 28360,
@@ -67957,7 +67957,19 @@
       "imageWidth": 1000,
       "imageHeight": 333,
       "hoverText": "realizing too late that it can read as 'de-anal-ing'",
-      "comments": 69
+      "comments": 82
+    },
+    {
+      "id": 28385,
+      "title": "Neglected",
+      "slug": "neglected",
+      "link": "https://www.dumbingofage.com/comic/neglected/",
+      "publishedAt": "2026-12-25T05:01:10.000Z",
+      "image": "https://www.dumbingofage.com/wp-content/uploads/2026/12/2026-12-25-neglected.png",
+      "imageWidth": 1000,
+      "imageHeight": 333,
+      "hoverText": "merry christmas, they get names!!!",
+      "comments": 37
     }
   ]
 }
